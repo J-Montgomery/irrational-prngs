@@ -1,0 +1,6 @@
+__pycache__/
+media/
+slides/
+.vscode/
+venv/
+*.pyc
